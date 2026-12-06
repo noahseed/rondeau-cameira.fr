@@ -54,3 +54,8 @@ l’hébergeur.
 - Vérifier que `/sitemap.xml` et `/robots.txt` sont accessibles après publication.
 - Ajouter au sitemap uniquement les pages publiques de ce site ; le site personnel
   sur le sous-domaine doit disposer de son propre sitemap.
+
+## Vérifier le formulaire de contact
+
+Lancer `python3 -m unittest discover -s tests -v`. Ces vérifications lisent
+les pages locales et n’envoient aucun message au service de formulaire.
